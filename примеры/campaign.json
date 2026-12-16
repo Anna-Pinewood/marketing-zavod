@@ -46,5 +46,10 @@
       "stop_reason": "Пользователь остановил кампанию",
       "stopped_at": "2026-12-14T10:03:08Z"
     }
+  },
+  "credits": {
+    "subscription_id": "subscription-1",
+    "ad_reservation_request_id": "reserve-ads-campaign-123",
+    "ad_reservation_id": "reservation-ads-123"
   }
 }
